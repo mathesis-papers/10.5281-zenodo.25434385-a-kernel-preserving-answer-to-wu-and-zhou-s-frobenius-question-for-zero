@@ -5,13 +5,15 @@
 We answer open problem (iv) of Wu and Zhou (arXiv:2609.00533v1, §8, p. 43) by pairing independent columns in their bordering construction to obtain a Frobenius-equivariant, rank-preserving bijection over every finite field of characteristic two without ordering field elements. The map takes upper triangular square-zero matrices to upper triangular zero Cholesky roots with exactly the same kernel. It commutes with field embeddings in characteristic two and with leading principal truncation. We count both families for each prescribed kernel.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25434386](https://doi.org/10.5281/zenodo.25434386)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25434385](https://doi.org/10.5281/zenodo.25434385)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [wu-zhou-cholesky](https://mathesis-omega-research.apps.chrono-ai.fun/papers/wu-zhou-cholesky?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/wu-zhou-cholesky?version=1
+Haobo Ma, Wenlin Zhang (2026). A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers. Mathesis, version 1. https://doi.org/10.5281/zenodo.25434386
 
 ## Statement progress
 
