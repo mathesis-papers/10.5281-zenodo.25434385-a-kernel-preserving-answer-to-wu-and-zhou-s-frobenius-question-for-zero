@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 71238,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "5144b89ba1c5e58bbd032c72ae51fd286404b00769718c3d7b14c609a35ceeac",
+      "sha256": "5144b89ba1c5e58bbd032c72ae51fd286404b00769718c3d7b14c609a35ceeac"
+    },
+    "source": {
+      "bytes": 10409,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "99b4ae4f9da2ba0213f0cf8d14ebff567e2d65a4cc073cecafa0e98820f424d3",
+      "sha256": "99b4ae4f9da2ba0213f0cf8d14ebff567e2d65a4cc073cecafa0e98820f424d3"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer open problem (iv) of Wu and Zhou (arXiv:2609.00533v1, §8, p. 43) by pairing independent columns in their bordering construction to obtain a Frobenius-equivariant, rank-preserving bijection over every finite field of characteristic two without ordering field elements. The map takes upper triangular square-zero matrices to upper triangular zero Cholesky roots with exactly the same kernel. It commutes with field embeddings in characteristic two and with leading principal truncation. We count both families for each prescribed kernel.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "0b8e5c633c617d660d0e7b09e12780539b717ab0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/0b8e5c633c617d660d0e7b09e12780539b717ab0/D5/S3/QuadraticForms/FrobeniusCholeskyResult.lean#L577"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 71238,
+      "sha256": "5144b89ba1c5e58bbd032c72ae51fd286404b00769718c3d7b14c609a35ceeac",
+      "url": "/api/v1/collected-papers/wu-zhou-cholesky/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T01:07:52.508828359Z",
+    "record": "wu-zhou-cholesky",
+    "repository_name": "10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero",
+    "source": {
+      "bytes": 10409,
+      "sha256": "99b4ae4f9da2ba0213f0cf8d14ebff567e2d65a4cc073cecafa0e98820f424d3",
+      "url": "/api/v1/collected-papers/wu-zhou-cholesky/files/source?version=1"
+    },
+    "title": "A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T01:07:52.508828359Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "wu-zhou-cholesky"
+  }
+}

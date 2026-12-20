@@ -1,0 +1,23 @@
+{
+  "id": "wu-zhou-cholesky",
+  "revision": 1,
+  "problem_ids": [
+    "wu-zhou-cholesky"
+  ],
+  "topic": "Frobenius-equivariant rank-preserving bijections for zero Cholesky fibers",
+  "title": "A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer open problem (iv) of Wu and Zhou (arXiv:2609.00533v1, §8, p. 43) by pairing independent columns in their bordering construction to obtain a Frobenius-equivariant, rank-preserving bijection over every finite field of characteristic two without ordering field elements. The map takes upper triangular square-zero matrices to upper triangular zero Cholesky roots with exactly the same kernel. It commutes with field embeddings in characteristic two and with leading principal truncation. We count both families for each prescribed kernel.",
+  "summary": "Coordinate minors and paired column bases give a Frobenius-equivariant bijection preserving the entire kernel. The written proof gives a product formula for each kernel and a twisted extension for forms with nonzero leading principal minors. FrobeniusCholeskyResult.result proves bijectivity, rank preservation and Frobenius equivariance over finite fields of characteristic two. Finite checks cover sizes 0–5 over F₂ and 0–3 over F₄ and F₈.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/0b8e5c633c617d660d0e7b09e12780539b717ab0/D5/S3/QuadraticForms/FrobeniusCholeskyResult.lean#L577"
+}

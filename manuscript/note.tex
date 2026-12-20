@@ -1,0 +1,127 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Characteristic-two triangular matrix fibers; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\[-2pt]\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\F}{\mathbb F}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer open problem (iv) of Wu and Zhou (arXiv:2609.00533v1, \S8, p.~43) by pairing independent columns in their bordering construction to obtain a Frobenius-equivariant, rank-preserving bijection over every $\F_{2^e}$ without ordering field elements. The map takes upper triangular square-zero matrices to upper triangular zero Cholesky roots with exactly the same kernel. It commutes with field embeddings in characteristic two and with leading principal truncation. We count both families for each prescribed kernel.
+\end{abstract}
+
+\section{Introduction}
+Can the bijection of Wu and Zhou be made to commute with entrywise squaring without sorting vectors by their field entries? We give such a map that preserves every linear relation among columns. For a field $K$, let $B_n(K)$ and $C_n(K)$ consist of the upper triangular $n\times n$ matrices satisfying $X^2=0$ and $U^{\mathsf T}U=0$, respectively. Our map sends each $X\in B_n(K)$ to a $U\in C_n(K)$ with $\ker U=\ker X$ whenever $K$ has characteristic two.
+
+Whitlatch \cite[Theorem~1]{w} and Whitlatch and Cooper \cite[Theorem~1]{wc} proved equality of the binary rank counts. The latter asked for a natural map \cite[\S4, p.~8]{wc}. Wu and Zhou gave a binary bijection \cite[Theorem~5.3]{wz} and proved equality of the rank counts in even characteristic \cite[Theorem~6.2]{wz}. Their extension in \cite[Remark~6.4]{wz} orders the field via a binary basis. We keep their transport between nested spaces, replacing the vector scan by tests of coordinate minors. Using the original columns as the first basis vectors makes the transport respect their coefficients. The construction uses the standard coordinate flag, leaving aside naturality under arbitrary changes of basis \cite[Remark~5.4]{wz}.
+
+\section{Main result}
+\begin{theorem}\label{thm:main}
+For each $n\geq 0$ there is one matrix of finite expressions in the entries of an $n\times n$ matrix, using only $0,1$, addition, multiplication, inversion and zero tests, whose evaluation over any characteristic-two field $K$ defines a bijection
+\[
+\Phi_{n,K}:B_n(K)\longrightarrow C_n(K),\qquad
+\ker\Phi_{n,K}(X)=\ker X.
+\]
+For any field embedding $\sigma:K\hookrightarrow L$, entrywise application of $\sigma$ commutes with $\Phi$. Taking any leading principal block commutes with $\Phi$ as well. In particular the rank of every leading principal block is preserved and $\Phi$ is Frobenius equivariant.
+\end{theorem}
+
+\begin{proof}
+All choices below use the indicated coordinate order; only integer indices are ordered. A list of $s$ columns is independent if and only if some $s\times s$ row minor is nonzero (the empty minor is $1$). Each scan described below therefore consists of finitely many zero tests, and a linear system with a selected invertible square coefficient matrix is solved by the adjugate formula. In characteristic two the coefficients in determinants and adjugates use only $0,1$.
+
+\smallskip\noindent\textit{Adapted bases.}
+Suppose $D$ is an $m\times m$ matrix and $S\subseteq\ker D$ is given as the image of a matrix with ordered columns. Take a basis of $S$ by scanning those columns and keeping each that increases the span. Independently choose an independent spanning list of columns of $D$ by the same rule, with indices $J$, and choose the lexicographically first increasing row tuple $I$ for which $D_{I,J}$ is invertible. For each coordinate $j\notin J$, in increasing order form the vector $k_j$ having coordinate $1$ at $j$, $0$ at all other coordinates outside $J$, and coordinates on $J$ given by $-D_{I,J}^{-1}D_{I,j}$. These vectors lie in $\ker D$: their images vanish on $I$, and restriction to $I$ is injective on the span of the selected columns of $D$, which contains all of $\im D$. The coordinates outside $J$ identify the $k_j$ with the standard basis there. Conversely, subtracting the corresponding combination from any vector of $\ker D$ leaves a vector supported on $J$ that vanishes by column independence. Thus the $k_j$ form a basis of $\ker D$. Starting with the basis of $S$, scan the $k_j$ and append each that increases the span. This gives a basis of $\ker D$ whose first $\dim S$ vectors span $S$.
+
+\smallskip\noindent\textit{Transport of a last column.}
+The empty matrix is the base of the induction. Suppose $A\in B_m(K)$ and $V=\Phi_{m,K}(A)\in C_m(K)$ have the same kernel by induction and hence the same rank $r$. The pairs
+\[
+(\ker A,\im A),\qquad(\ker V^{\mathsf T},\im V)
+\]
+have respective dimensions $(m-r,r)$ on both sides, with each image contained in its corresponding kernel. Use the adapted bases just described, with $D=A$ and $D=V^{\mathsf T}$ and image columns from $A$ and $V$, respectively. Denote the two basis matrices by $P,Q$. For $v\in\ker A$ there is a unique $\alpha$ with $P\alpha=v$; solve for $\alpha$ on the first invertible row minor of $P$, and put $w=Q\alpha$. Call this linear isomorphism $T$. The greedy scans of $A$ and $V$ select the same column indices, since $\ker A=\ker V$ says that exactly the same coefficient vectors give relations. For each selected index $i$, we have $T(Ae_i)=Ve_i$ by the order of the two bases, where $e_i$ is the $i$th coordinate vector. Each discarded column has the same expansion on both sides, so $TA=V$. This includes the empty basis case.
+
+Let $s(w)=\sum_i w_i$. An upper triangular matrix in $B_{m+1}(K)$ has the first block form below, with $Av=0$: its final diagonal entry must square to zero. An upper triangular matrix in $C_{m+1}(K)$ has the second block form, with $V^{\mathsf T}w=0$: its final diagonal $c$ satisfies $c^2=\sum_i w_i^2=s(w)^2$, so $c=s(w)$ by injectivity of squaring. Define the extension by
+\[
+\Phi_{m+1,K}\!:\quad
+\begin{pmatrix}A&v\\0&0\end{pmatrix}
+\longmapsto
+\begin{pmatrix}V&w\\0&s(w)\end{pmatrix}.
+\]
+To invert, first recover $A$ from $V$ by the smaller bijection, then recover $v$ by reversing the kernel transport. To compare kernels, take $a\in K^m$ and $b\in K$. The upper part of the right matrix applied to $(a,b)$ is
+\[
+ Va+bw=T(Aa+bv).
+\]
+It vanishes precisely when $Aa+bv=0$. In that case $bw=-Va$, so $bs(w)=0$ as well, since $s(u)^2=u^{\mathsf T}u=0$ for every $u\in\im V$. Thus the full kernels agree, completing the induction.
+
+\smallskip\noindent\textit{Uniformity and compatibility.}
+For fixed $n$ all scans have bounds depending only on $n$, and each rank or choice of index set corresponds to a branch in a finite tree of zero tests. Unroll the tree, substituting the expressions for the leading block whenever its entries are used. On branches outside the stated domain, any missing case can be assigned output zero; inversion is used only on nonzero pivots on the domain. This gives the required finite expressions. A field embedding preserves $0,1$, the operations and the truth of the zero tests, so it preserves the entire computation. In particular this applies to squaring, an injective field homomorphism in characteristic two, and an automorphism when the field is finite. The leading block on the right is the smaller map on the leading block on the left, giving compatibility with every leading principal truncation by iteration.
+\end{proof}
+
+\begin{corollary}
+For $d\mid e$ with $d\geq 1$, the bijection over $\F_{2^e}$ restricts to the same bijection over its subfield $\F_{2^d}$. The sets of matrices with any prescribed sequence of leading principal ranks are equivariantly bijective under Frobenius.
+\end{corollary}
+\begin{proof}
+The subfield assertion follows by applying the embedding identity to $\F_{2^d}\hookrightarrow\F_{2^e}$ and using bijectivity over the subfield. The truncation identity and rank preservation give the assertion for each rank sequence; entrywise squaring preserves those ranks.
+\end{proof}
+
+\section{Counting by kernel}
+Let $q=2^e$ with $e\ge1$. In $\F_q^n$ let $E_j$ be the span of the first $j$ coordinate vectors, with $E_0=0$. Given a subspace $H$, put $r_j=j-\dim(H\cap E_j)$.
+
+\begin{corollary}\label{count}
+In each of $B_n(\F_q)$ and $C_n(\F_q)$ the number of matrices with kernel $H$ is
+\[
+ \prod_{\substack{1\le j\le n\\r_j>r_{j-1}}}
+ \left(q^{j-1-r_{j-1}}-q^{r_{j-1}}\right).
+\]
+This also counts upper triangular $Y$ with $Y^2=I$ and fixed space $H$.
+\end{corollary}
+\begin{proof}
+Build $X$ in $B_n$ with kernel $H\cap E_j$ at stage $j$. Write $A$ for the preceding block and $r=r_{j-1}$. If $r_j=r$, the new relation can be written $(a,1)\in H\cap E_j$ in the first $j$ coordinates. It forces $v=-Aa$, independent of the representative $a$ modulo $\ker A$. This choice works since $A^2=0$, and the old relations together with $(a,1)$ span the new kernel.
+
+If $r_j=r+1$, there is no relation involving the last column with nonzero last coefficient. Exactly the vectors in $\ker A\setminus\im A$ work, giving the displayed factor. Multiplication from the unique empty matrix proves the formula, including an empty product of one. Once a factor vanishes there are no further extensions. Theorem~\ref{thm:main} transfers the count to $C_n$. Finally $Y=I+X$ gives the familiar bijection of \cite[Corollary~6.3]{wz}, since $(I+X)^2=I+X^2$ in characteristic two. Its fixed space is $\ker X$. This also gives the extension to other fields of characteristic two discussed in \cite[\S3, p.~5]{w} and \cite[\S4, p.~8]{wc}.
+\end{proof}
+
+\begin{corollary}\label{twist}
+For a symmetric matrix $G$ over $\F_q$ with all leading principal minors nonzero, the same formula counts upper triangular $U$ with $U^{\mathsf T}GU=0$ and $\ker U=H$. For general nondegenerate $G$, even the rank counts can vary within an isometry class.
+\end{corollary}
+\begin{proof}
+Successively subtract from each coordinate vector its orthogonal projection onto the span of the preceding ones for the form $G$. Each such span is nondegenerate. The resulting orthogonal vectors have nonzero norms by nondegeneracy of the successive spans. Scaling by inverse square roots gives an upper triangular basis matrix $S$ with $S^{\mathsf T}GS=I$. Thus $V\mapsto SV$ takes $C_n$ bijectively to the twisted fiber and preserves kernels.
+
+Over $\F_2$, compare $I_2$ with its Gram matrix in the basis $(1,1),(0,1)$, namely $\left(\begin{smallmatrix}0&1\\1&1\end{smallmatrix}\right)$. For $I_2$ the first column must vanish and the second lies on the line through $(1,1)$, giving one rank-one root. For the second form both columns may independently be any multiple of $(1,0)$, and self-orthogonality forces this condition. There are three rank-one roots.
+\end{proof}
+This addresses the role of the flag in \cite[\S8(v)]{wz}. A general twisted recurrence, the odd-characteristic and Hermitian problems, and the arbitrary-target questions of \cite[\S8]{wz} lie outside this argument.
+
+\paragraph{Scope.}
+The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/0b8e5c633c617d660d0e7b09e12780539b717ab0/D5/S3/QuadraticForms/FrobeniusCholeskyResult.lean#L577}{\texttt{FrobeniusCholeskyResult.result}} proves that for each $e\geq1$ and $n\geq0$ a matrix of arithmetic recipes works in every characteristic-two field of cardinality $2^e$, giving bijectivity, rank preservation and Frobenius equivariance. The same file's \texttt{uniform\_rank\_recipe} gives the field-uniform bijectivity and rank statement without the cardinality condition. The lemma \href{https://github.com/the-omega-institute/trureturing/blob/0b8e5c633c617d660d0e7b09e12780539b717ab0/D5/S3/QuadraticForms/FrobeniusCholeskyRecipes.lean#L119}{\texttt{recipe\_map\_map}} gives compatibility of recipe evaluation with field embeddings. The specific kernel identity, simultaneous compatibility across sizes and fields, and Corollaries~2--4 have written proofs above. The finite checker compares the construction with the two matrix equations, tests ranks, kernels, counts for observed kernels, Frobenius and truncation, and checks the inclusions of $\F_2$: it covers $0\le n\le 5$ over $\F_2$ and $0\le n\le 3$ over $\F_4$ and $\F_8$.
+
+\begin{thebibliography}{9}
+\bibitem{w} H. Whitlatch, \emph{On the Number of Cholesky Roots of the Zero Matrix over $\F_2$}, 2021. \url{https://arxiv.org/abs/2109.06130v1}.
+\bibitem{wc} H. Whitlatch and J. Cooper, \emph{Counting Cholesky factorizations of the zero matrix over $\F_2$}, 2025. \url{https://arxiv.org/abs/2512.12496v1}.
+\bibitem{wz} H. Wu and K. Zhou, \emph{Singular Cholesky Fibers over Finite Fields}, 2026. \url{https://arxiv.org/abs/2609.00533v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

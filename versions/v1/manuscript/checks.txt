@@ -1,0 +1,14 @@
+F_2 n=0 | 1 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree
+F_2 n=1 | 1 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree
+F_2 n=2 | 2 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree
+F_2 n=3 | 6 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree
+F_2 n=4 | 28 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree
+F_2 n=5 | 192 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree
+F_4 n=0 | 1 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree | prime-field inclusion agrees
+F_4 n=1 | 1 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree | prime-field inclusion agrees
+F_4 n=2 | 4 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree | prime-field inclusion agrees
+F_4 n=3 | 28 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree | prime-field inclusion agrees
+F_8 n=0 | 1 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree | prime-field inclusion agrees
+F_8 n=1 | 1 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree | prime-field inclusion agrees
+F_8 n=2 | 8 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree | prime-field inclusion agrees
+F_8 n=3 | 120 per fiber | rank, kernel, fixed-kernel counts, Frobenius and truncation agree | prime-field inclusion agrees

@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:wu-zhou-cholesky:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "0b8e5c633c617d660d0e7b09e12780539b717ab0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0b8e5c633c617d660d0e7b09e12780539b717ab0/D5/S3/QuadraticForms/FrobeniusCholeskyResult.lean#L577"
+      },
+      "lineage": "collected:wu-zhou-cholesky:s1",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\im": "\\operatorname{im}",
+        "\\rk": "\\operatorname{rank}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-zhou-cholesky",
+      "scope": "in_scope",
+      "statement": "For each $n\\geq 0$ there is one matrix of finite expressions in the entries of an $n\\times n$ matrix, using only $0,1$, addition, multiplication, inversion and zero tests, whose evaluation over any characteristic-two field $K$ defines a bijection\n\\[\n\\Phi_{n,K}:B_n(K)\\longrightarrow C_n(K),\\qquad\n\\ker\\Phi_{n,K}(X)=\\ker X.\n\\]\nFor any field embedding $\\sigma:K\\hookrightarrow L$, entrywise application of $\\sigma$ commutes with $\\Phi$. Taking any leading principal block commutes with $\\Phi$ as well. In particular the rank of every leading principal block is preserved and $\\Phi$ is Frobenius equivariant.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers",
+      "toolchain": null,
+      "version": 1,
+      "work": "wu-zhou-cholesky"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:wu-zhou-cholesky:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0b8e5c633c617d660d0e7b09e12780539b717ab0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0b8e5c633c617d660d0e7b09e12780539b717ab0/D5/S3/QuadraticForms/FrobeniusCholeskyResult.lean#L577"
+      },
+      "lineage": "collected:wu-zhou-cholesky:s2",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\im": "\\operatorname{im}",
+        "\\rk": "\\operatorname{rank}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-zhou-cholesky",
+      "scope": "in_scope",
+      "statement": "For $d\\mid e$ with $d\\geq 1$, the bijection over $\\F_{2^e}$ restricts to the same bijection over its subfield $\\F_{2^d}$. The sets of matrices with any prescribed sequence of leading principal ranks are equivariantly bijective under Frobenius.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers",
+      "toolchain": null,
+      "version": 1,
+      "work": "wu-zhou-cholesky"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:wu-zhou-cholesky:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0b8e5c633c617d660d0e7b09e12780539b717ab0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0b8e5c633c617d660d0e7b09e12780539b717ab0/D5/S3/QuadraticForms/FrobeniusCholeskyResult.lean#L577"
+      },
+      "lineage": "collected:wu-zhou-cholesky:s3",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\im": "\\operatorname{im}",
+        "\\rk": "\\operatorname{rank}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-zhou-cholesky",
+      "scope": "in_scope",
+      "statement": "In each of $B_n(\\F_q)$ and $C_n(\\F_q)$ the number of matrices with kernel $H$ is\n\\[\n \\prod_{\\substack{1\\le j\\le n\\\\r_j>r_{j-1}}}\n \\left(q^{j-1-r_{j-1}}-q^{r_{j-1}}\\right).\n\\]\nThis also counts upper triangular $Y$ with $Y^2=I$ and fixed space $H$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers",
+      "toolchain": null,
+      "version": 1,
+      "work": "wu-zhou-cholesky"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:wu-zhou-cholesky:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0b8e5c633c617d660d0e7b09e12780539b717ab0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0b8e5c633c617d660d0e7b09e12780539b717ab0/D5/S3/QuadraticForms/FrobeniusCholeskyResult.lean#L577"
+      },
+      "lineage": "collected:wu-zhou-cholesky:s4",
+      "macros": {
+        "\\F": "\\mathbb F",
+        "\\im": "\\operatorname{im}",
+        "\\rk": "\\operatorname{rank}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-zhou-cholesky",
+      "scope": "in_scope",
+      "statement": "For a symmetric matrix $G$ over $\\F_q$ with all leading principal minors nonzero, the same formula counts upper triangular $U$ with $U^{\\mathsf T}GU=0$ and $\\ker U=H$. For general nondegenerate $G$, even the rank counts can vary within an isometry class.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers",
+      "toolchain": null,
+      "version": 1,
+      "work": "wu-zhou-cholesky"
+    }
+  ]
+}

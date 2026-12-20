@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A kernel-preserving answer to Wu and Zhou's Frobenius question for zero Cholesky fibers"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/wu-zhou-cholesky?version=1"
+license: "CC-BY-4.0"

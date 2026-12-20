@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "wu-zhou-cholesky"
+}
